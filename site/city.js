@@ -215,7 +215,7 @@
       cssVar: '--v-werner',
       color: '#86eac4',
       url: 'https://www.milb.com/omaha/schedule',
-      icon: 'marks/venues/milb.com.png',
+      icon: 'marks/venues/omaha.svg',
       alias: /werner park/i,
     },
     'Morrison Stadium': { // Union Omaha's ground on Creighton's campus; nothing on Ticketmaster, the league schedule is injected
