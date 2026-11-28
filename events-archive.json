@@ -2019,6 +2019,25 @@
    "time": "20:00:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Yale",
+   "date": "2026-11-27",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-yale-omaha-nebraska-11-27-2026/event/0600651AEDEDD983",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-23T00:54:19.338Z",
+    "from": 35.23
+   }
   }
  ]
 }
