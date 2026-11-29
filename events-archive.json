@@ -2038,6 +2038,39 @@
     "checked": "2026-11-23T00:54:19.338Z",
     "from": 35.23
    }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Monster Jam",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/monster-jam-omaha-nebraska-11-28-2026/event/060064D9922B6DC3",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:10.991Z",
+    "from": 33.65
+   }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Hockey v Yale",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/omaha-hockey-v-yale-omaha-nebraska-11-28-2026/event/0600651AEEB3DA9F",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NCHCHockey.com"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:17:31.029Z",
+    "from": 35.23
+   }
   }
  ]
 }
