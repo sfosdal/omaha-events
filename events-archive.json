@@ -2071,6 +2071,28 @@
     "checked": "2026-11-25T00:17:31.029Z",
     "from": 35.23
    }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Monster Jam",
+   "date": "2026-11-29",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/monster-jam-omaha-nebraska-11-29-2026/event/060064D992D17030",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:30:56.035Z",
+    "from": 32.1
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
   }
  ]
 }
