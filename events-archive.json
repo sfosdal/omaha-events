@@ -2093,6 +2093,37 @@
    "time": "19:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "arts"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Oral Roberts Golden Eagles",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-oral-roberts-golden-omaha-nebraska-12-01-2026/event/06006549D602F039",
+   "type": "sports",
+   "status": "cancelled",
+   "statusSince": "2026-11-29T18:53:40.006Z",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-19T21:53:49.045Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Mount Marty (S.D.)",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-mount-marty-omaha-nebraska-12-01-2026/event/06006542B9DFEDFB",
+   "type": "sports",
+   "tickets": {
+    "box": 2026,
+    "resale": 0,
+    "checked": "2026-12-02T00:31:42.888Z",
+    "from": 21.6
+   }
   }
  ]
 }
