@@ -2148,6 +2148,30 @@
    "time": "19:30:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball vs. Stephen F. Austin",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-vs-stephen-f-omaha-nebraska-12-04-2026/event/06006537A7BFB8ED",
+   "type": "sports"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Sioux City Musketeers",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "#IMOMSOHARD",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/imomsohard-la-vista-nebraska-12-04-2026/event/20006506C0442F84",
+   "type": "arts"
   }
  ]
 }
