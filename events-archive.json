@@ -2172,6 +2172,64 @@
    "time": "19:30:00",
    "url": "https://www.ticketmaster.com/imomsohard-la-vista-nebraska-12-04-2026/event/20006506C0442F84",
    "type": "arts"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Nebraska Cornhuskers",
+   "date": "2026-12-05",
+   "time": "12:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-nebraska-cornhuskers-omaha-nebraska-12-05-2026/event/06006549D607F03D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:13:20.464Z",
+    "from": 67.83
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Sioux Falls Stampede",
+   "date": "2026-12-05",
+   "time": "18:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "River City Mixed Chorus",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Imminence - Axis Mundi Tour: North America 2026",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-omaha-nebraska-12-05-2026/event/200064CA906A19BD",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T01:13:40.550Z",
+    "from": 34.58
+   }
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "Blue October",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/blue-october-la-vista-nebraska-12-05-2026/event/2000646CC4254AB9",
+   "type": "concert"
   }
  ]
 }
