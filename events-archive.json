@@ -2230,6 +2230,34 @@
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/blue-october-la-vista-nebraska-12-05-2026/event/2000646CC4254AB9",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "2026 UNO Dance Competition",
+   "date": "2026-12-06",
+   "time": "10:00:00",
+   "url": "https://www.ticketmaster.com/2026-uno-dance-competition-omaha-nebraska-12-06-2026/event/0600655DB55C9264",
+   "type": "arts",
+   "tickets": {
+    "box": 9845,
+    "resale": 0,
+    "checked": "2026-12-04T23:22:43.805Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Trippie Redd - The Non-disclosure Agreement Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/trippie-redd-the-nondisclosure-agreement-tour-omaha-nebraska-12-06-2026/event/2000653193E33466",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T20:40:04.801Z",
+    "from": 120.78
+   }
   }
  ]
 }
