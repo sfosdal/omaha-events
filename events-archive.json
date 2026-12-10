@@ -2266,6 +2266,37 @@
    "time": "19:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "arts"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Coach Kirsten Bernthal Booth Press Conference",
+   "date": "2026-12-09",
+   "time": "14:00",
+   "url": "https://omahamavs.com/news/2026/12/2/kirsten-bernthal-booth-named-head-volleyball-coach",
+   "type": "sports"
+  },
+  {
+   "venue": "The Astro Theater",
+   "title": "BenDeLaCreme Presents The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/bendelacreme-presents-the-jinkx-dela-holiday-la-vista-nebraska-12-09-2026/event/200064D0CB9B378F",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:45:54.998Z",
+    "from": 70.25
+   }
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
   }
  ]
 }
