@@ -2297,6 +2297,22 @@
    "time": "19:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
   }
  ]
 }
