@@ -2313,6 +2313,43 @@
    "time": "19:30:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "2026 Blue Collar Boxing",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/2026-blue-collar-boxing-omaha-nebraska-12-11-2026/event/0600651FF379ED27",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:34:24.906Z",
+    "from": 33.1
+   }
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Lincoln Stars",
+   "date": "2026-12-11",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
   }
  ]
 }
