@@ -2350,6 +2350,50 @@
    "time": "19:30:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Yesterday and Today",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Gonzaga Bulldogs",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-gonzaga-bulldogs-omaha-nebraska-12-12-2026/event/06006549D60BF040",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:56:28.479Z",
+    "from": 23
+   },
+   "soldOut": true
   }
  ]
 }
