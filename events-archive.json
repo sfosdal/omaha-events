@@ -2394,6 +2394,22 @@
     "from": 23
    },
    "soldOut": true
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Maybe Happy Ending (Touring)",
+   "date": "2026-12-13",
+   "time": "18:30:00",
+   "url": "https://www.omahaperformingarts.org",
+   "type": "arts"
   }
  ]
 }
