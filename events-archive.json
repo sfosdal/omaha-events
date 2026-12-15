@@ -2410,6 +2410,14 @@
    "time": "18:30:00",
    "url": "https://www.omahaperformingarts.org",
    "type": "arts"
+  },
+  {
+   "venue": "Orpheum Theater",
+   "title": "Love Actually Live in Concert",
+   "date": "2026-12-14",
+   "time": "19:30:00",
+   "url": "https://www.ticketomaha.com/events/love-actually-in-concert-r9f7",
+   "type": "movie"
   }
  ]
 }
