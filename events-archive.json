@@ -2418,6 +2418,54 @@
    "time": "19:30:00",
    "url": "https://www.ticketomaha.com/events/love-actually-in-concert-r9f7",
    "type": "movie"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Women's Basketball v Northern Colorado",
+   "date": "2026-12-15",
+   "time": "17:30:00",
+   "url": "https://www.ticketmaster.com/omaha-womens-basketball-v-northern-colorado-omaha-nebraska-12-15-2026/event/06006537999A97B9",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:13.411Z",
+    "from": 19.13
+   }
+  },
+  {
+   "venue": "CHI Health Center Omaha",
+   "title": "Creighton Bluejays vs Mount St. Mary's Mountaineers",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/creighton-bluejays-vs-mount-st-marys-omaha-nebraska-12-15-2026/event/06006549D610F04A",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:33.615Z",
+    "from": 20
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "Omaha Men's Basketball vs. Sam Houston",
+   "date": "2026-12-15",
+   "time": "19:45:00",
+   "url": "https://www.ticketmaster.com/omaha-mens-basketball-vs-sam-houston-omaha-nebraska-12-15-2026/event/06006542BCD9F4BF",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:12:53.812Z",
+    "from": 28.83
+   }
   }
  ]
 }
