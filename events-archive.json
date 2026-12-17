@@ -2466,6 +2466,20 @@
     "checked": "2026-12-15T07:12:53.812Z",
     "from": 28.83
    }
+  },
+  {
+   "venue": "Steelhouse Omaha",
+   "title": "Trivium: Crown In The Grave World Tour",
+   "date": "2026-12-16",
+   "time": "18:35:00",
+   "url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-omaha-nebraska-12-16-2026/event/200064EFBE5A30EF",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:19:28.286Z",
+    "from": 71.65
+   }
   }
  ]
 }
