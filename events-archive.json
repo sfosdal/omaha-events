@@ -2480,6 +2480,46 @@
     "checked": "2026-12-15T07:19:28.286Z",
     "from": 71.65
    }
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNO Commencement – 9 A.M.",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "url": "https://www.baxterarena.com/event/uno-commencement-9-a-m-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNO Commencement – 3 P.M.",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "url": "https://www.baxterarena.com/event/uno-commencement-3-p-m-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Baxter Arena",
+   "title": "UNMC Commencement",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://www.baxterarena.com/event/unmc-commencement-4/",
+   "type": "community"
+  },
+  {
+   "venue": "Liberty First Credit Union Arena",
+   "title": "Omaha Lancers vs. Madison Capitols",
+   "date": "2026-12-18",
+   "time": "19:05:00",
+   "url": "https://www.libertyfirstcreditunionarena.com/events/all",
+   "type": "sports"
+  },
+  {
+   "venue": "Slowdown",
+   "title": "Pet Rock",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.theslowdown.com/",
+   "type": "concert"
   }
  ]
 }
