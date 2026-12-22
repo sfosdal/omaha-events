@@ -2556,6 +2556,14 @@
    "time": "19:30:00",
    "url": "https://www.theslowdown.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Holland Performing Arts Center",
+   "title": "Home Free",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://omahaperformingarts.org/our-venues/holland",
+   "type": "concert"
   }
  ]
 }
